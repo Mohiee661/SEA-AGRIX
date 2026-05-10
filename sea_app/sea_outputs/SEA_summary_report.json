@@ -1,0 +1,12 @@
+{
+  "initial_rmse": 11.217349081008306,
+  "total_drifts": 4,
+  "final_risk": "NORMAL",
+  "top_features": [
+    "production",
+    "rainfall_sum",
+    "year",
+    "solar_rad_avg",
+    "temp_avg"
+  ]
+}
